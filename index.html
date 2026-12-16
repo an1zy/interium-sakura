@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09060b">
+  <meta name="robots" content="noindex, nofollow">
+  <title>INTERIUM: Sakura Legit конфиг для CS2</title>
+  <meta name="description" content="Страница выдачи Sakura Legit конфига для INTERIUM: скачивание файла, установка и строгий чек-лист безопасной легит игры в CS2.">
+  <link rel="icon" type="image/png" href="./assets/interium-eye-sakura.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="ic-download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+    </symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24">
+      <path d="M12 2.5c2.7 1.9 5.5 2.9 8 3.5V11c0 4.9-2.9 8.6-8 10.7C6.9 19.6 4 15.9 4 11V6c2.5-.6 5.3-1.6 8-3.5Z"/>
+      <path d="m8.8 11.8 2.1 2.1 4.4-4.4"/>
+    </symbol>
+    <symbol id="ic-petal" viewBox="0 0 24 24">
+      <path d="M12 3c2.5 2.4 4 5.2 4 8.2a4 4 0 0 1-8 0C8 8.2 9.5 5.4 12 3Z"/>
+      <path d="M12 15v6"/>
+    </symbol>
+    <symbol id="ic-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="12" height="12" rx="2"/>
+      <path d="M15 5V4.5A1.5 1.5 0 0 0 13.5 3h-9A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H5"/>
+    </symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24">
+      <path d="m5 12 4.5 4.5L19 7"/>
+    </symbol>
+    <symbol id="ic-arrows" viewBox="0 0 24 24">
+      <path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>
+    </symbol>
+    <symbol id="ic-expand" viewBox="0 0 24 24">
+      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+    </symbol>
+    <symbol id="ic-close" viewBox="0 0 24 24">
+      <path d="M18 6 6 18M6 6l12 12"/>
+    </symbol>
+    <symbol id="ic-send" viewBox="0 0 24 24">
+      <path d="m21 3-9.5 18-2.8-7.2L2 11 21 3Zm0 0-12.3 10.8"/>
+    </symbol>
+  </svg>
+
+  <canvas class="petals-layer" id="petals-canvas" aria-hidden="true"></canvas>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="#top" aria-label="INTERIUM, в начало страницы">
+        <img src="./assets/interium-eye-sakura.png" alt="" width="34" height="31">
+        <span>INTERIUM</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Разделы страницы">
+        <a href="#top">Выдача</a>
+        <a href="#visuals">Визуалы</a>
+        <a href="#install">Установка</a>
+        <a href="#rules">Правила</a>
+      </nav>
+
+      <button class="icon-btn" id="petals-toggle" type="button" aria-pressed="true" aria-label="Переключить лепестки сакуры" title="Выключить лепестки">
+        <svg aria-hidden="true"><use href="#ic-petal"/></svg>
+        <span class="btn-caption">Лепестки</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Sakura Legit конфиг для INTERIUM</h1>
+          <p class="hero-lead">Спасибо за покупку. Забирай готовый легит конфиг с мягкими сакура визуалами, инструкцию и строгий гид против бана.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="btn-download-cfg" href="./files/SAKURA_LEGIT_CONFIG.json" download="Sakura LEGIT CONFIG.json">
+              <span class="btn-sheen" aria-hidden="true"></span>
+              <svg aria-hidden="true"><use href="#ic-download"/></svg>
+              <span>Скачать конфиг</span>
+            </a>
+
+            <a class="btn btn-secondary" href="#rules">
+              <svg aria-hidden="true"><use href="#ic-shield"/></svg>
+              <span>Правила безопасной игры</span>
+            </a>
+          </div>
+
+          <dl class="spec-row">
+            <div>
+              <dt>Файл</dt>
+              <dd id="spec-file">Sakura LEGIT CONFIG.json (20,2 КБ)</dd>
+            </div>
+            <div>
+              <dt>Режим</dt>
+              <dd>CS2 Premier / MM</dd>
+            </div>
+            <div>
+              <dt>Стиль</dt>
+              <dd>Нежная сакура</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="comparator-stage">
+          <div class="comparator" id="chams-comparator" style="--split: 50%">
+            <img class="comp-img comp-inv" src="./assets/sakura-invisible.jpg" alt="Чамсы Invisible в конфиге Sakura Legit на карте Mirage" width="1024" height="575" fetchpriority="high" draggable="false">
+            <img class="comp-img comp-vis" src="./assets/sakura-visible.jpg" alt="Чамсы Visible в конфиге Sakura Legit на карте Mirage" width="1024" height="575" fetchpriority="high" draggable="false">
+
+            <div class="comp-beam" aria-hidden="true">
+              <span class="comp-knob">
+                <svg aria-hidden="true"><use href="#ic-arrows"/></svg>
+              </span>
+            </div>
+
+            <span class="comp-tag comp-tag-left">Visible</span>
+            <span class="comp-tag comp-tag-right">Invisible</span>
+
+            <input
+              class="comp-range"
+              id="comp-slider"
+              type="range"
+              min="4"
+              max="96"
+              value="50"
+              aria-label="Сравнение чамсов Visible и Invisible"
+            >
+          </div>
+
+          <div class="comp-bar">
+            <span class="comp-hint">Потяни линию, чтобы сравнить блестящие сакура чамсы</span>
+            <div class="comp-presets" role="group" aria-label="Быстрые положения ползунка">
+              <button type="button" data-split="92">Visible</button>
+              <button type="button" data-split="50" class="is-active">50 / 50</button>
+              <button type="button" data-split="8">Invisible</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visuals" aria-labelledby="visuals-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="visuals-title">Визуалы на карте</h2>
+          <p class="section-desc">Закатное небо сакуры, мягкий розовый блум, блестящие полупрозрачные чамсы и чистая читаемость без перегруза экрана.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot">
+            <button class="shot-trigger" type="button" data-full="./assets/sakura-mirage-1.jpg" data-caption="Mirage A плент: закатное небо сакуры, снег и блестящие чамсы">
+              <img src="./assets/sakura-mirage-1.jpg" alt="Визуалы Sakura Legit на пленте A карты Mirage" width="1024" height="575" loading="lazy">
+              <span class="shot-zoom" aria-hidden="true"><svg><use href="#ic-expand"/></svg></span>
+            </button>
+            <figcaption>Mirage A плент: розовый блум, закатный скайбокс и чистый силуэт</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <button class="shot-trigger" type="button" data-full="./assets/sakura-mirage-2.jpg" data-caption="Общий план на Mirage: мягкий свет и падающие лепестки">
+              <img src="./assets/sakura-mirage-2.jpg" alt="Общий план визуалов Sakura Legit на карте Mirage" width="1024" height="575" loading="lazy">
+              <span class="shot-zoom" aria-hidden="true"><svg><use href="#ic-expand"/></svg></span>
+            </button>
+            <figcaption>Общий план: мягкое освещение, спокойные тени и комфортная картинка</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install" aria-labelledby="install-title">
+      <div class="container setup-grid">
+        <div class="setup-col">
+          <h2 id="install-title">Быстрая установка</h2>
+          <ol class="steps">
+            <li>
+              <h3>Скачай файл конфига</h3>
+              <p>Нажми кнопку «Скачать конфиг» выше, чтобы сохранить <code class="inline-code">Sakura LEGIT CONFIG.json</code>.</p>
+            </li>
+            <li>
+              <h3>Открой папку конфигов Interium</h3>
+              <p>Нажми <kbd>Win</kbd> + <kbd>R</kbd>, вставь путь ниже и нажми <kbd>Enter</kbd>.</p>
+              <div class="path-box">
+                <code id="cfg-path">%appdata%\INTERIUM\Counter-Strike 2 [V2]\config</code>
+                <button class="copy-btn" id="copy-path" type="button" aria-label="Скопировать путь к папке конфигов">
+                  <svg aria-hidden="true"><use href="#ic-copy"/></svg>
+                  <span id="copy-label">Копировать</span>
+                </button>
+              </div>
+            </li>
+            <li>
+              <h3>Загрузи конфиг в меню</h3>
+              <p>Перенеси файл в открывшуюся папку, обнови список конфигов в Interium и загрузи его. Перед первым матчем пробегись по правилам справа.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="setup-col" id="rules">
+          <div class="rules-head">
+            <h2 id="rules-title">Правила безопасной легит игры</h2>
+            <output class="rules-count" id="rules-count" aria-live="polite">0 из 8</output>
+          </div>
+          <p class="rules-note">Строгий чек-лист для Premier и MM, чтобы свести риск репортов и VAC Live к минимуму. Отмечай прочитанное.</p>
+
+          <ol class="checklist" id="rules-list" aria-labelledby="rules-title">
+            <li>
+              <label>
+                <input type="checkbox" value="1">
+                <span><strong>Не води прицелом по стенам.</strong> Смотри на силуэт через стены периферийно, не держи перекрестие на враге до его выхода.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="2">
+                <span><strong>Никакого резкого преаима.</strong> Проверяй стандартные углы и нычки, даже если видишь по ВХ, что там пусто.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="3">
+                <span><strong>Не убивай сквозь смоки и флешки.</strong> В легите это главный повод для репорта; жди, пока дым полностью рассеется.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="4">
+                <span><strong>Не простреливай стены на фраг вслепую.</strong> Простреливай только дефолтные места и уже после контакта, не доводи до килла вслепую.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="5">
+                <span><strong>Держи естественную реакцию и паузы.</strong> Не клади двоих или троих за долю секунды, отпускай триггер в суете.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="6">
+                <span><strong>Следи за процентом хэдшотов (до 45%).</strong> Не ставь головы каждый раунд, чередуй стрельбу в тело и с разных девайсов.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="7">
+                <span><strong>Без киллов в прыжке и ноускопов.</strong> Стреляй с земли и через нормальный прицел, не провоцируй лишние репорты.</span>
+              </label>
+            </li>
+            <li>
+              <label>
+                <input type="checkbox" value="8">
+                <span><strong>Не пались на инфе и клатчах.</strong> Не беги на другой плент до реального звука или бомбы и не вытаскивай каждый клатч 1 в 3.</span>
+              </label>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <div class="footer-brand">
+        <img src="./assets/interium-eye-sakura.png" alt="" width="26" height="24">
+        <div>
+          <p class="footer-name">INTERIUM Sakura Legit</p>
+          <p class="footer-sub">Спокойных каток, чистого легита и приятной атмосферы.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a class="footer-link" id="link-support" href="https://t.me/an1zy" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="#ic-send"/></svg>
+          <span>Поддержка @an1zy</span>
+        </a>
+        <a class="footer-link" href="./files/SAKURA_LEGIT_CONFIG.json" download="Sakura LEGIT CONFIG.json">
+          <svg aria-hidden="true"><use href="#ic-download"/></svg>
+          <span>Скачать конфиг</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр скриншота">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрыть просмотр">
+      <svg aria-hidden="true"><use href="#ic-close"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="./assets/sakura-mirage-1.jpg" alt="Скриншот визуалов Sakura Legit на карте Mirage">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg aria-hidden="true"><use href="#ic-check"/></svg>
+    <span id="toast-text"></span>
+  </div>
+</body>
+</html>
