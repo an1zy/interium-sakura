@@ -734,6 +734,50 @@ kbd {
   border-color: var(--accent-sakura);
 }
 
+/* Keybinds Ledger Table */
+.binds-block {
+  margin-block-start: 40px;
+  padding-block-start: 32px;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.binds-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-block-start: 20px;
+}
+
+.binds-table th,
+.binds-table td {
+  text-align: start;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.binds-table th {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--ink-dim);
+  padding-block-start: 0;
+}
+
+.binds-table td:first-child {
+  font-weight: 600;
+  color: var(--ink-primary);
+  padding-inline-start: 0;
+}
+
+.binds-table td:nth-child(2) {
+  font-size: 0.875rem;
+  color: var(--ink-secondary);
+}
+
+.binds-table td:last-child,
+.binds-table th:last-child {
+  text-align: end;
+  padding-inline-end: 0;
+}
+
 /* Interactive Checklist */
 .rules-head {
   display: flex;
